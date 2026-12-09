@@ -1,4 +1,60 @@
-# bnan430-portfolio
+# Insha Khan · Data Visualization Portfolio
+
+## About Me
+Finance and Business Analytics student at the University of Arizona, starting as an Investment Banking Analyst in New York City in June 2027. I turn messy business data into one clear recommendation for the person making the decision: reconciling source systems in Excel, building interactive Tableau dashboards, and designing every chart around a single takeaway with accessible, on-brand color.
+
+[Tableau Public](https://public.tableau.com/app/profile/insha.khan2284/vizzes) · [LinkedIn](https://www.linkedin.com/in/insha-t-khan/)
+
+## Featured Work
+
+### Mail the Wildcat Rewards pilot to five Southwest states: 97 customers qualify
+
+**Client:** Bear Down Bank · **For:** VP of Card Growth · **Decision:** which single customer group receives the pre-approved pilot mailing
+
+**Recommendation:** Mail customers in Texas, Colorado, New Mexico, Nevada and Utah, where 97 of 221 (43.9%) pass all three Credit Risk guardrails, compared with 17.4% everywhere else.
+
+**Built with:** Tableau (relationships, FIXED LOD, parameter, highlight actions, navigation buttons), Excel
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com:9443/views/CardGrowthAnalysis-WildcatsRewardsOffer/ExploratoryDashboard?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+### Replace 440 non-contactless cards early for $3,520
+
+**Client:** Bear Down Bank · **For:** Director of Card Operations · **Decision:** which cards go in one early-replacement batch this quarter
+
+**Recommendation:** Replace the 440 non-contactless cards that expire in April 2027 or later, at $8 each, for $3,520. The other 1,253 renew on schedule by March 2027, so including them would waste $10,024.
+
+**Built with:** Tableau (relationships across two systems, date calculations, filter and highlight actions, navigation buttons), Excel
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com:9443/views/CardPortfolioReview-ContactlessReadiness_17924811701990/ExploratoryDash?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+### Put Tables on a margin recovery plan: it loses 8.5 cents on every dollar of sales
+
+**Client:** Southwest Office Solutions · **For:** VP of Merchandising · **Decision:** which one subcategory gets next year's margin recovery plan
+
+**Recommendation:** Put Tables on the plan. Its -8.5% margin and $16,937 loss on $200,237 in sales are the worst of all 17 subcategories, nearly four times Bookcases and Supplies combined.
+
+**Built with:** Excel (cleaning and reconciling three source sheets), Tableau (filter and highlight actions, navigation buttons)
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com:9443/views/AdvancinginExcelandTableau_17894412290380/ExploratoryDash?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+## More Work
+
+- **[IMDb Movies 2000–2022: Brand Standard Rebuild](https://public.tableau.com:9443/views/DataPlusMovies2000-2023_17954845749530/DataMoviesIMDBDashboard?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**: rebranded a public movie dashboard to the IMDb Brand Toolkit and recommended a family-friendly ad package (family-friendly movies average 61,391 votes per movie vs. 33,886 for R-rated).
+- **[Adobe Express work sample](adobe/khan-data-storytelling.pdf)**: one-page brief for Bear Down Bank's VP of Card Growth.
+- **[Adobe Express pitch deck](adobe/khan-product-pitch.pdf)**: seven-slide pitch for a 97-customer Wildcat Rewards pilot.
+
+## Training and Credentials
+
+- **[Power BI training: what I can do](https://public.tableau.com:9443/views/PowerBIStory1/PowerBIStory?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**: DataCamp's Introduction to Power BI, Introduction to DAX in Power BI, and Data Visualization in Power BI, applied to business decisions. [Certificates](Certifications/)
+- **Adobe Digital Academy:** Data Storytelling and Product Pitch with Generative AI. [Work and badges](Adobe/)
+- **Anthropic AI Fluency: Framework & Foundations.** [Certificate](AI/)
+
+## How I Use AI
+
+I use AI as a fast second opinion: critiquing dashboards against the Storytelling with Data framework, rechecking counts against source files, and proofreading. I don't rely on it for the numbers or the recommendation; I verify every figure in Excel or Tableau, accept or reject each suggestion with a reason, and never upload confidential data. [See my AI work](AI/)
+
+## Course Log
+
 Portfolio of projects from my Data Visualization course. This will include the completion of assignments in Excel, Tableau, PowerBI through DataCamp, Adobe Express, and various AI tools. 
 
 This dashboard shows E-commerce profitabilities across different categories and subcategories of Southwest Office Solutions product line. https://public.tableau.com/views/AdvancinginExcelandTableau_17894412290380/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link 
