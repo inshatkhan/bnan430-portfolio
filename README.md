@@ -15,7 +15,7 @@ Finance and Business Analytics student at the University of Arizona, starting as
 
 **Built with:** Tableau (relationships, FIXED LOD, parameter, highlight actions, navigation buttons), Excel
 
-[View the interactive dashboard on Tableau Public](https://public.tableau.com:9443/views/CardGrowthAnalysis-WildcatsRewardsOffer/ExploratoryDashboard?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/insha.khan2284/viz/CardGrowthAnalysis-WildcatsRewardsOffer/ExploratoryDashboard)
 
 ### Replace 440 non-contactless cards early for $3,520
 
@@ -25,7 +25,7 @@ Finance and Business Analytics student at the University of Arizona, starting as
 
 **Built with:** Tableau (relationships across two systems, date calculations, filter and highlight actions, navigation buttons), Excel
 
-[View the interactive dashboard on Tableau Public](https://public.tableau.com:9443/views/CardPortfolioReview-ContactlessReadiness_17924811701990/ExploratoryDash?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/insha.khan2284/viz/CardPortfolioReview-ContactlessReadiness_17924811701990/ExploratoryDash)
 
 ### Put Tables on a margin recovery plan: it loses 8.5 cents on every dollar of sales
 
@@ -35,17 +35,17 @@ Finance and Business Analytics student at the University of Arizona, starting as
 
 **Built with:** Excel (cleaning and reconciling three source sheets), Tableau (filter and highlight actions, navigation buttons)
 
-[View the interactive dashboard on Tableau Public](https://public.tableau.com:9443/views/AdvancinginExcelandTableau_17894412290380/ExploratoryDash?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/insha.khan2284/viz/AdvancinginExcelandTableau_17894412290380/ExploratoryDash)
 
 ## More Work
 
-- **[IMDb Movies 2000–2022: Brand Standard Rebuild](https://public.tableau.com:9443/views/DataPlusMovies2000-2023_17954845749530/DataMoviesIMDBDashboard?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**: rebranded a public movie dashboard to the IMDb Brand Toolkit and recommended a family-friendly ad package (family-friendly movies average 61,391 votes per movie vs. 33,886 for R-rated).
-- **[Adobe Express work sample](adobe/khan-data-storytelling.pdf)**: one-page brief for Bear Down Bank's VP of Card Growth.
-- **[Adobe Express pitch deck](adobe/khan-product-pitch.pdf)**: seven-slide pitch for a 97-customer Wildcat Rewards pilot.
+- **[IMDb Movies 2000–2022: Brand Standard Rebuild](https://public.tableau.com/app/profile/insha.khan2284/viz/DataPlusMovies2000-2023_17954845749530/DataMoviesIMDBDashboard)**: rebranded a public movie dashboard to the IMDb Brand Toolkit and recommended a family-friendly ad package (family-friendly movies average 61,391 votes per movie vs. 33,886 for R-rated).
+- **[Adobe Express work sample](Adobe/khan-data-storytelling.pdf)**: one-page brief for Bear Down Bank's VP of Card Growth.
+- **[Adobe Express pitch deck](Adobe/khan-product-pitch.pdf)**: seven-slide pitch for a 97-customer Wildcat Rewards pilot.
 
 ## Training and Credentials
 
-- **[Power BI training: what I can do](https://public.tableau.com:9443/views/PowerBIStory1/PowerBIStory?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**: DataCamp's Introduction to Power BI, Introduction to DAX in Power BI, and Data Visualization in Power BI, applied to business decisions. [Certificates](Certifications/)
+- **[Power BI training: what I can do](https://public.tableau.com/app/profile/insha.khan2284/viz/PowerBIStory1/PowerBIStory)**: DataCamp's Introduction to Power BI, Introduction to DAX in Power BI, and Data Visualization in Power BI, applied to business decisions. [Certificates](Certifications/)
 - **Adobe Digital Academy:** Data Storytelling and Product Pitch with Generative AI. [Work and badges](Adobe/)
 - **Anthropic AI Fluency: Framework & Foundations.** [Certificate](AI/)
 
